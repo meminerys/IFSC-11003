@@ -10,7 +10,33 @@ html {
         padding: 0;
     }
 /* UTILITY ---------------------------------------------------------------------------------------------------------------------------------------------*/
+img{
+    max-width: 100%;
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px 0 10px 30px;
+}
 
+.img-right{
+    float: right;
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px 0 10px 30px;
+}
+
+.img-left {
+    float: left;
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 10px 30px 10px 0;
+}
+
+.img-center {
+    display: block;
+    border: 1px solid #ccc;
+    padding: 5px;
+    margin: 30px auto;
+}
 /* GLOBAL --------------------------------------------------------------------------------------------------------------------------------------------- */
 body {
     font-family: Helvetica, garamond;
@@ -23,10 +49,6 @@ width: 90vw;
 max-width:992px;
 margin:20px auto;
 }
-
-/* main{
-
-} */
 
 header{
 display: grid;
@@ -42,7 +64,6 @@ header p {
 header .main-nav {
     grid-area: 2 / 1 / 3 / 4;
     background-color: #fff;
-
 }
 
 .main-nav ul{
@@ -53,17 +74,6 @@ header .main-nav {
         margin: 0;
         justify-content: center;
 }
-
-a{
-    text-decoration: none;
-    border-bottom: none;
-}
-
-a:visited{
-    text-decoration: none;
-    border-bottom: none;
-}
-
 
 header h1 {
     grid-area: 3 / 1 / 4 / 4;
@@ -131,9 +141,20 @@ h2 {
     grid-area: 1 / 1 / 2 / 4;
 }
 
-#missions-prev article.m-prev {
-    display: flex;
+article.m-prev, article.a-prev {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 100px 100px;
+    background-image: url("/assets/img/flex-frog.png");
+    color: #fff;
+    border: none;
+}
 
+article.m-prev h3, article.a-prev h3{
+    grid-area: 2 / 1 / 3 / 2;
+    display: flex;
+    align-items: flex-end;
+    font-size: 1.7rem;
 }
 
 /* MISSIONS */
