@@ -1,0 +1,3 @@
+this is a text file to make the directory appear in github
+vscode does not allow me to upload files to the codespace, so I have to push them from the repository
+yay
