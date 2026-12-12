@@ -50,19 +50,19 @@ margin:20px auto;
 header{
 display: grid;
 grid-template-columns: repeat(3, 1fr) 150px;
-grid-template-rows: 55px 200px 50px;
+grid-template-rows: 75px 200px 50px;
 background-color: #000;
 }
 
 header img {
     grid-area: 1 / 4 / 2 / 5;
     background-color: #000;
-    width: 50px;
+    width: 70px;
     height: 50px;
     max-width: 100%;
     border: none;
     align-self: start;
-    margin: 2px auto;
+    margin: auto auto;
     padding: 0;
 }
 
@@ -147,6 +147,23 @@ footer{
 .foot-summary{
     grid-area: 1 / 1 / 2 / 4;
     margin: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+.foot-summary img{
+    max-width: 150px;
+    padding-right: 20px;
+    border-right: 2px solid #fff;
+    
+}
+
+.foot-summary p {
+    align-self: left;
+    margin: 5px 5px;
+    padding: 0;
+    max-width: 10%;
+    font-size: 1.3rem;
 }
 
 .foot-nav ul{
@@ -154,7 +171,7 @@ footer{
     display:flex;
     flex-direction:column;
     padding: 20px;
-    gap: 20px;
+    gap: 15px;
     list-style-type: none;
 }
 
@@ -180,6 +197,8 @@ a {
 
 a.mid-page {
     font-weight: normal;
+    text-decoration: underline;
+    margin: 2px auto 5px auto;
 }
 
 p {
@@ -203,11 +222,12 @@ h2 {
     grid-area: 1 / 1 / 2 / 4;
 }
 
-article.m-prev, article.a-prev {
+article.m-prev {
     display: grid;
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 100px 100px;
-    background-image: url("/assets/img/flex-frog.png");
+    /* background-image: url("/assets/img/flex-frog.png"); */
+    /* placeholder */
     color: #fff;
     border: none;
     box-shadow: -2px 2px 2px gray;
@@ -243,9 +263,41 @@ article.m-prev h3, article.a-prev h3{
     background-position: center;
 }
 
+#articles-prev .a-prev {
+    border: 2px solid gray;
+    color: #000;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 50px 150px;
+    
+}
+
+#articles-prev .aprev-head {
+    grid-area: 1 / 1 / 2 / 3;
+}
+
+#articles-prev .a-prev h3 {
+    text-shadow: none;
+    align-items: start;
+}
+
+#articles-prev .a-prev p {
+    margin: 5px auto;
+}
+
+#articles-prev .a-prev p.prev-summary {
+    margin: 15px auto 5px auto;
+    grid-area: 2 / 1 / 3 / 3;
+}
+
+#articles-prev .a-prev .prev-summary a{
+   font-weight: normal;
+   text-decoration: underline;
+}
 
 
-/* MISSIONS */
+
+/* MISSIONS-------------------------------------------------------------------------------------------------------------- */
 
 #miss-body h2 {
     color: #d1244c;
@@ -297,6 +349,8 @@ table.mission-data {
 .mission-art img{
     max-width: 80%;
     float: right;
+    max-height: 100%;
+    min-height: 40%;
 }
 
 .mission-art figure {
@@ -316,19 +370,68 @@ table.mission-data {
     margin-top: 20px;
 }
 
-#jwst, #wire, #wise {
-    max-height: 100%;
+/* NEWS -------------------------------------------------------------------------------------------------------------- */
+
+article.news-art {
+    display: grid;
+    grid-template-rows: 150px 1fr;
+    grid-template-columns: 100%;
 }
 
-
-
-
-/* ARTICLES */
-h4{
-    font-size:small;
+.news-art div.news-info {
+    grid-area: 1 / 1 / 2 / 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 
+.news-art div.news-info h3.title {
+   font-size: x-large;
+   margin: 10px auto 5px auto;
+}
 
+.news-info p.author {
+    margin: 0;
+}
+
+.news-info a {
+    color: #313dad;
+}
+
+div.news-info div.pub-info {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    justify-content: space-around;
+}
+
+.pub-info .ed-date {
+    margin-left: 20px;
+}
+
+.news-art div.news-info p {
+    font-size: small;
+    /* margin: 0; */
+}
+
+.news-art .news-info blockquote.byline {
+    border-bottom: 2px solid gray;
+    font-style: italic;
+}
+
+.news-art div.news-content {
+    grid-area: 2 / 1 / 3 / 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 20px;
+}
+
+.news-art div.news-content p{
+    text-indent: 2em;
+}
 
 /* MEDIA ---------------------------------------------------------------------------------------------------------------------------------------------- */
 
