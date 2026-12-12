@@ -159,7 +159,6 @@ footer{
 }
 
 .foot-summary p {
-    align-self: left;
     margin: 5px 5px;
     padding: 0;
     max-width: 10%;
@@ -431,6 +430,22 @@ div.news-info div.pub-info {
 
 .news-art div.news-content p{
     text-indent: 2em;
+}
+
+.visually-hidden:focus,
+.visually-hidden:focus-visible {
+    clip: auto;
+    height: auto;
+    width: auto;
+    margin: 0;
+    padding: 10px 14px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    background: #ffffff;
+    color: #172635;
+    z-index: 9999;
+    border-radius: 6px;
 }
 
 /* MEDIA ---------------------------------------------------------------------------------------------------------------------------------------------- */
