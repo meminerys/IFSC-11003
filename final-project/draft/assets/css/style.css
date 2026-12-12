@@ -12,9 +12,6 @@ html {
 /* UTILITY ---------------------------------------------------------------------------------------------------------------------------------------------*/
 img{
     max-width: 100%;
-    border: 1px solid #ccc;
-    padding: 5px;
-    margin: 10px 0 10px 30px;
 }
 
 .img-right{
@@ -35,7 +32,7 @@ img{
     display: block;
     border: 1px solid #ccc;
     padding: 5px;
-    margin: 30px auto;
+    margin: auto auto;
 }
 /* GLOBAL --------------------------------------------------------------------------------------------------------------------------------------------- */
 body {
@@ -107,10 +104,10 @@ header .page-nav {
     padding: 0 12px;
 }
 
-.page-nav ul li:nth-child(2) {
-    border-left: 2px solid #000;
+#home-body .page-nav ul li {
+    /* border-left: 2px solid #000; */
     border-right: 2px solid #000;
-    padding: 0 12px;
+    padding: 0 12px 0 0;
 }
 
 header h1 {
@@ -125,7 +122,7 @@ header h1 {
 }
 
 header h1 {
-    background-image: url("../images/background/earth.webp");
+    background-image: url("../img/bg/earth.webp");
     background-position: bottom;
     min-width: 700px;
 }
@@ -168,7 +165,7 @@ footer{
 
 a {
     text-decoration: none;
-    color: #315dcc;
+    color: #d1244c;
     font-weight: bold;
 }
 
@@ -178,7 +175,7 @@ a {
 
 .foot-nav a{
     font-weight: normal;
-    color: #e35280;
+    color: #fff;
 }
 
 p {
@@ -209,29 +206,89 @@ article.m-prev, article.a-prev {
     background-image: url("/assets/img/flex-frog.png");
     color: #fff;
     border: none;
+    box-shadow: -2px 2px 2px gray;
 }
 
 article.m-prev h3, article.a-prev h3{
-    grid-area: 2 / 1 / 3 / 2;
+    grid-area: 2 / 1 / 3 / 3;
     display: flex;
     align-items: flex-end;
-    font-size: 1.7rem;
+    font-size: 1.5rem;
+    z-index: 1;
+    text-shadow: -2px 2px 2px #000;
 }
+
+#roman-prev {
+    background-image: url("../../assets/img/page/galactic-center-s.jpg");
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+}
+
+#webb-prev {
+    background-image: url("../../assets/img/page/pillars-square.png");
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+}
+
+#pandora-prev {
+    background-image: url("../../assets/img/page/pandora-concept-s.jpg");
+    background-color: #000;
+    background-size: cover;
+    background-position: center;
+}
+
+
 
 /* MISSIONS */
-.mission-art, .news-art {
-    margin: 5px;
-    border-style: dotted;
+
+#miss-body h2 {
+    color: #d1244c;
 }
 
-.mission-art h3 {
-    border-bottom: 1px solid;
+.mission-art, .news-art {
+    margin: 5px;
+    /* border-style: dotted; */
 }
 
 #miss-body .page-nav ul li:nth-child(2), #article-body .page-nav ul li:nth-child(2) {
     border-left: 2px solid #000;
     border-right: none;
     padding: 0 12px;
+}
+
+article.mission-art {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    grid-template-rows: 20px 1fr 1.5fr;
+}
+
+.mission-art h3 {
+    grid-area: 1 / 1 / 2 / 3;
+    text-decoration: underline;
+    margin: 5px;
+}
+
+table.mission-data {
+    grid-area: 2 / 1 / 3 / 2;
+    border-collapse: collapse;
+    margin: 10px 0;
+}
+
+.mission-data th {
+    text-align:left;
+    padding: 5px;
+}
+
+.mission-data td {
+    text-align: right;
+}
+
+.mission-art p {
+    grid-row-start: 3;
+    grid-column: 1 /span 2 ;
+    margin-top: 20px;
 }
 
 
