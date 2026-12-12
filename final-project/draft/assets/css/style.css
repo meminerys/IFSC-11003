@@ -59,7 +59,6 @@ header img {
     background-color: #000;
     width: 50px;
     height: 50px;
-    background-color: none;
     max-width: 100%;
     border: none;
     align-self: start;
@@ -119,6 +118,7 @@ header h1 {
     background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23fafedd' fill-opacity='0.4' fill-rule='evenodd'/%3E%3C/svg%3E");
     font-family: 'Inter';
     font-size: 4rem;
+    text-shadow: 2px 2px 2px #000;
 }
 
 header h1 {
@@ -176,6 +176,10 @@ a {
 .foot-nav a{
     font-weight: normal;
     color: #fff;
+}
+
+a.mid-page {
+    font-weight: normal;
 }
 
 p {
@@ -250,6 +254,7 @@ article.m-prev h3, article.a-prev h3{
 .mission-art, .news-art {
     margin: 5px;
     /* border-style: dotted; */
+    border-color: lightgray;
 }
 
 #miss-body .page-nav ul li:nth-child(2), #article-body .page-nav ul li:nth-child(2) {
@@ -260,8 +265,8 @@ article.m-prev h3, article.a-prev h3{
 
 article.mission-art {
     display: grid;
-    grid-template-columns: 30% 70%;
-    grid-template-rows: 20px 1fr 1.5fr;
+    grid-template-columns: 40% 60%;
+    grid-template-rows: 20px 220px 1fr;
 }
 
 .mission-art h3 {
@@ -273,7 +278,11 @@ article.mission-art {
 table.mission-data {
     grid-area: 2 / 1 / 3 / 2;
     border-collapse: collapse;
-    margin: 10px 0;
+    /* margin: 10px 0; */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    margin: 15px 0;
 }
 
 .mission-data th {
@@ -285,11 +294,33 @@ table.mission-data {
     text-align: right;
 }
 
+.mission-art img{
+    max-width: 80%;
+    float: right;
+}
+
+.mission-art figure {
+    grid-area: 1 / 2 / 3 / 3;
+    margin-top: 0;
+}
+
+.mission-art figcaption{
+    float: right;
+    font-style: italic;
+    /* grid-area: 1 / 2 / 2 / 3; */
+}
+
 .mission-art p {
     grid-row-start: 3;
     grid-column: 1 /span 2 ;
     margin-top: 20px;
 }
+
+#jwst, #wire, #wise {
+    max-height: 100%;
+}
+
+
 
 
 /* ARTICLES */
