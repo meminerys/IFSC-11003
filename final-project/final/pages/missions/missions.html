@@ -7,14 +7,21 @@
         <meta name="description" content="Current and prior explorations into space.">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link rel="stylesheet" href="../../assets/css/style.css">
+        <!-- font -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+            rel="stylesheet">
+        <!-- icon library for mobile -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     </head>
 
     <body id="miss-body">
         <header>
-            <h1>Missions</h1>
+            <div class="banner">
+                <h1>Missions</h1>
+            </div>
             <img src="../../assets/img/page/nasa-6.svg" alt="NASA logo"/>
              <nav class="main-nav">
             <ul>
@@ -29,11 +36,19 @@
                 <li><a href="#miss-past">Previous Missions</a></li>
             </ul>
         </nav>
+        <nav class="mobile-nav">
+            <a href="javascript:void(0);" class="active"><img src="../../assets/img/page/nasa-6.svg" alt="NASA logo" onclick="mobileNavM()" /></a>
+            <div id="mobile-links-m">
+                <a href="../home/index.html">Home</a>
+                <a href="../missions/missions.html">Missions</a>
+                <a href="../articles/articles.html">News</a>
+            </div>
+        </nav>
         </header>
         <main id="miss-main" class="container">
             <section id="miss-current">
                 <h2>Current Missions</h2>
-                <article class="mission-art">
+                <article class="mission-art" id="roman-mission">
                     <h3>Nancy Grace Roman Space Telescope</h3>
                     <figure>
                     <figcaption>A render of the Nancy Grace Roman space Telescope.</figcaption>
@@ -63,7 +78,7 @@
                     planet-forming disks, complete a statistical census of planetary systems in our galaxy, and settle essential questions
                     in the areas of dark energy, exoplanets, and infrared astrophysics.</p>
                 </article>
-                 <article class="mission-art">
+                 <article class="mission-art" id="pandora-mission">
                     <h3>Pandora</h3>
                     <figure>
                         <figcaption>Artist's concept of Pandora, without thermal blanketing.</figcaption>
@@ -96,7 +111,7 @@
                 stars cause tiny dips in starlight. Scientists are interested in further observing these worlds because transits can
                 also reveal information about the planet's atmosphere.</p>
                 </article>
-                <article class="mission-art">
+                <article class="mission-art" id="webb-mission">
                     <h3>James Webb Space Telescope</h3>
                     <figure>
                         <img id="jwst" src="../../assets/img/page/jwst-model-f.png" alt="Diamond-shaped silver panels are a platform for a satellite dish made of gold hexagonal plates."/>
@@ -131,7 +146,7 @@
                 <h2>Previous Missions</h2>
                 <a class="mid-page" href="#top">Back to top</a>
                 <!-- may remove this with js implimentation depending on formatting changes -->
-                <article class="mission-art">
+                <article class="mission-art" id="wise-mission">
                     <h3>WISE</h3>
                     <figure>
                         <img id="wise" src="../../assets/img/page/wise-s.png" alt="A metal hexagon with a cylindrical camera lens distended to the front. Thre's a reflective panel on top."/>
@@ -165,7 +180,7 @@
                         near-Earth
                         asteroids.</p>
                 </article>
-                 <article class="mission-art">
+                 <article class="mission-art" id="wire-mission">
                     <h3>Wide-field Infrared Explorer (WIRE)</h3>
                     <figure>
                         <img id="wire" src="../../assets/img/page/wire-f.jpg" alt="A white cylinder with gold foil wrapped around the lower half."/>
@@ -197,7 +212,7 @@
                     time to prevent the total loss of the frozen hydrogen used to cool the primary science instrument. Attempts to recover
                     control of the spacecraft were successful, though as a result of the coolant loss no science data were obtainable.</p>
                 </article>
-                 <article class="mission-art">
+                 <article class="mission-art" id="iras-mission">
                     <h3>Infrared Astronomical Satellite (IRAS)</h3>
                     <figure>
                         <img id="iras" src="../../assets/img/page/iras-f.jpg" alt="A silvery-blue cylinder with gold foil on the front and a horizontal solar panel across the long edge."/>
@@ -230,28 +245,28 @@
             </section>
         
         </main>
-        <footer>
-            <div class="foot-summary">
-                <a aria-label="aboutNasa" href="https://www.nasa.gov/about/"><img src="../../assets/img/page/nasa-6.svg" alt="NASA logo" /></a>
-                <p>National Aeronautics and Space Administration</p>
-            </div>
-        
-            <div class="foot-nav">
-                <nav class="end-nav">
-                    <ul>
-                        <li><a href="#top">Back to Top</a></li>
-                        <li><a href="../home/index.html">Home</a></li>
-                        <li><a href="../missions/missions.html">Missions</a></li>
-                        <li><a href="../articles/articles.html">News</a></li>
-                    </ul>
-                </nav>
-            </div>
-        
-            <div class="foot-disclaim">
-                This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing
-                this
-                work.
-            </div>
-        </footer>
+    <footer>
+        <p>National Aeronautics and Space Administration</p>
+        <a aria-label="aboutNasa" href="https://www.nasa.gov/about/"><img src="../../assets/img/page/nasa-still.png"
+                alt="NASA logo" /></a>
+    
+        <div class="foot-nav">
+            <nav class="end-nav">
+                <ul>
+                    <li><a href="#top">Back to Top</a></li>
+                    <li><a href="../home/index.html">Home</a></li>
+                    <li><a href="../missions/missions.html">Missions</a></li>
+                    <li><a href="../articles/articles.html">News</a></li>
+                </ul>
+            </nav>
+        </div>
+    
+        <div class="foot-disclaim">
+            This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing
+            this
+            work.
+        </div>
+    </footer>
+    <script src="../../assets/js/scripts.js"></script>
     </body>
 </html>

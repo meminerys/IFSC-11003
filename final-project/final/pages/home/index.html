@@ -7,9 +7,12 @@
     <title>Space Exploration | Home</title>
     <meta name="description" content="Home Page for Space Exploration.">
     <link rel="stylesheet" href="../../assets/css/style.css">
+    <!-- font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <!-- icon library for mobile -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     </head>
     
     <body id="home-body">
@@ -30,7 +33,18 @@
                 <li><a href="#articles-prev">Recent News</a></li>
             </ul>
         </nav>
+        <div class="banner">
         <h1 id="home-h1">Space Exploration</h1>
+        </div>
+
+        <nav class="mobile-nav">
+            <a href="javascript:void(0);" class="active"><img src="../../assets/img/page/nasa-6.svg" alt="NASA logo" onclick="mobileNav()" /></a>
+            <div id="mobile-links">
+                <a href="../home/index.html">Home</a>
+                <a href="../missions/missions.html">Missions</a>
+                <a href="../articles/articles.html">News</a>
+            </div>
+        </nav>
     </header>
 
     <main id="home-main" class="container">
@@ -43,53 +57,58 @@
 
         <h2>Recent Missions</h2>
         <section id="missions-prev">
+            <a href="../missions/missions.html#roman-mission">
             <article class="m-prev" id="roman-prev">
                 <h3>Nancy Grace Roman Space Telescope</h3>
-            </article>
+            </article></a>
+            <a href="../missions/missions.html#webb-mission">
             <article class="m-prev" id="webb-prev">
                 <h3>James Webb Space Telescope</h3>
-            </article>
+            </article></a>
+            <a href="../missions/missions.html#pandora-mission">
             <article class="m-prev" id="pandora-prev">
                 <h3>Pandora</h3>
-            </article>
+            </article></a>
         </section>
-        <a class="mid-page" href="../missions/missions.html#miss-current">See Missons</a>
+        <a class="mid-page" href="../missions/missions.html#miss-current">See All Missons</a>
         <h2>Recent News</h2>
         <section id="articles-prev">
+        <a class="plain" href="../articles/articles.html#article-1">
             <article class="a-prev">
                 <div class="aprev-head">
                     <h3>Article 1</h3>
                     <p>25 September 2026</p>
                 </div>
-                <p class="prev-summary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos vel eligendi doloribus cupiditate veritatis facere alias aspernatur recusandae non soluta, ea quibusdam odit cumque tempore. <a href="../articles/articles.html#new-news">Read more</a></p>
-            </article>
+                <p class="prev-summary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos vel eligendi doloribus cupiditate veritatis facere alias aspernatur recusandae non soluta, ea quibusdam odit cumque tempore.</p>
+            </article></a>
 
+        <a class="plain" href="../articles/articles.html#article-2">
             <article class="a-prev">
                 <div class="aprev-head">
                     <h3>Article 2</h3>
                     <p>19 August 2026</p>
                 </div>
                 <p class="prev-summary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos vel eligendi doloribus cupiditate
-                    veritatis facere alias aspernatur recusandae non soluta, ea quibusdam odit cumque tempore. <a href="../articles/articles.html#new-news">Read more</a></p>
-            </article>
+                    veritatis facere alias aspernatur recusandae non soluta, ea quibusdam odit cumque tempore.</p>
+            </article></a>
 
+        <a class="plain" href="../articles/articles.html#article-3">
             <article class="a-prev">
                 <div class="aprev-head">
                     <h3>Article 3</h3>
                     <p>26 March 2026</p>
                 </div>
                 <p class="prev-summary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos vel eligendi doloribus cupiditate
-                    veritatis facere alias aspernatur recusandae non soluta, ea quibusdam odit cumque tempore. <a href="../articles/articles.html#new-news">Read more</a></p>
-            </article>
-            
+                    veritatis facere alias aspernatur recusandae non soluta, ea quibusdam odit cumque tempore.</p>
+            </article></a>
         </section>
+        <a class="mid-page" href="../articles/articles.html">See All Articles</a>
     </main>
+
     <footer>
-        <div class="foot-summary">
-            <a aria-label="aboutNasa" href="https://www.nasa.gov/about/"><img src="../../assets/img/page/nasa-6.svg" alt="NASA logo" /></a>
-            <p>National Aeronautics and Space Administration</p>
-        </div>
-    
+        <p>National Aeronautics and Space Administration</p>
+        <a aria-label="aboutNasa" href="https://www.nasa.gov/about/"><img src="../../assets/img/page/nasa-still.png" alt="NASA logo" /></a>
+        
         <div class="foot-nav">
             <nav class="end-nav">
                 <ul>
@@ -107,5 +126,6 @@
             work.
         </div>
     </footer>
+    <script src="../../assets/js/scripts.js"></script>
     </body>
 </html>

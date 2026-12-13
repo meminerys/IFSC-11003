@@ -7,15 +7,22 @@
     <title>Space Exploration | News</title>
     <meta name="description" content="See the latest news and releases from Space Exploration.">
     <link rel="stylesheet" href="../../assets/css/style.css">
+    <!-- font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <!-- icon library for mobile -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     </head>
 
     <body id="article-body">
         <header id="art-header">
         <img src="../../assets/img/page/nasa-6.svg" alt="NASA logo"/>
-            <h1>News</h1>
+            <div class="banner">
+                <h1>News</h1>
+            </div>
               <nav class="main-nav">
             <ul>
                 <li><a href = "../home/index.html">Home</a></li>
@@ -29,11 +36,20 @@
                 <li><a href="#all-news">All</a></li>
             </ul>
         </nav>
+        <nav class="mobile-nav">
+            <a href="javascript:void(0);" class="active"><img src="../../assets/img/page/nasa-6.svg" alt="NASA logo"
+                    onclick="mobileNavA()" /></a>
+            <div id="mobile-links-a">
+                <a href="../home/index.html">Home</a>
+                <a href="../missions/missions.html">Missions</a>
+                <a href="../articles/articles.html">News</a>
+            </div>
+        </nav>
         </header>
 <main id="art-main" class="container">
     <section id="new-news">
         <h2>New</h2>
-        <article class="news-art">
+        <article class="news-art" id="article-1">
             <div class="news-info">
                 <h3 class="title">Article 1</h3>
                 <p class="author">By <a href="">Author Link</a></p>
@@ -49,7 +65,7 @@
                     <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Id nihil delectus, aperiam impedit deserunt quam mollitia consectetur, suscipit vero perspiciatis porro fuga distinctio! Earum, quibusdam maiores atque ad nobis labore, nemo placeat iste perferendis repellat, obcaecati consectetur voluptatum eum eveniet fugiat laboriosam id natus error exercitationem praesentium? Ut exercitationem impedit quas doloribus doloremque? Exercitationem debitis neque quia vero iste a! Voluptas aut commodi impedit soluta dignissimos odio alias asperiores quisquam magnam? Ipsa nulla minus enim unde sed soluta minima.</p>
             </div>
         </article>
-     <article class="news-art">
+     <article class="news-art" id="article-2">
             <div class="news-info">
                 <h3 class="title">Article 2</h3>
                 <p class="author">By <a href="">Author Link</a></p>
@@ -65,7 +81,7 @@
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, quam. Ullam eaque necessitatibus, blanditiis assumenda unde, velit neque dignissimos aperiam consequatur tempora placeat quos sunt est debitis quidem quasi reiciendis doloremque voluptate ea? Dolorem recusandae fugit expedita quasi velit ex minus non error quae. Accusamus dolores vero, ipsam suscipit sapiente atque odit quod facere, quas assumenda quo soluta ipsa, ab optio debitis sint? Dolores eius voluptatum veniam ipsa, molestiae dignissimos tempore obcaecati nihil eum reprehenderit consequatur vel corrupti, quibusdam praesentium voluptate sunt qui ex hic ut. Quod quas aliquid ullam necessitatibus harum assumenda adipisci! Tempore enim magnam temporibus laudantium!</p>
             </div>
     </article>
-    <article class="news-art">
+    <article class="news-art" id="article-3">
             <div class="news-info">
                 <h3 class="title">Article 3</h3>
                 <p class="author">By <a href="https://youtu.be/dQw4w9WgXcQ">Author Link</a></p>
@@ -86,7 +102,7 @@
     <section id="all-news">
         <h2>All</h2>
         <a class="mid-page" href="#top">Back to top</a>
-        <article class="news-art">
+        <article class="news-art" id="article-4">
             <div class="news-info">
                 <h3 class="title">Article 4</h3>
                 <p class="author">By <a href="">Author Link</a></p>
@@ -102,7 +118,7 @@
                 <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fuga sunt minima ad, totam, molestiae saepe sequi enim, aliquid delectus alias eos pariatur nisi ratione assumenda qui vel laudantium! Perferendis ea possimus amet repellendus non nemo vitae soluta explicabo optio provident quaerat ab necessitatibus officia a dolorem esse magnam quos quis, aliquid accusamus, impedit, tempora corrupti laudantium! Cupiditate, recusandae hic possimus quasi harum dolore placeat, numquam cumque, eveniet odio dolor! Cum, explicabo omnis.</p>
             </div>
         </article>
-         <article class="news-art">
+         <article class="news-art" id="article-5">
             <div class="news-info">
                 <h3 class="title">Article 5</h3>
                 <p class="author">By <a href="">Author Link</a></p>
@@ -118,7 +134,7 @@
                 <p>Lorem ipsum dolor sit amet.</p>
             </div>
         </article>
-         <article class="news-art">
+         <article class="news-art" id="article-6">
             <div class="news-info">
                 <h3 class="title">Article 6</h3>
                 <p class="author">By <a href="">Author Link</a></p>
@@ -134,7 +150,7 @@
                 <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Totam ad ipsam magnam, minima sapiente quas aut aliquam incidunt unde inventore quos saepe temporibus repellendus perspiciatis alias ut. Commodi, facere.</p>
             </div>
         </article>
-         <article class="news-art">
+         <article class="news-art" id="article-7">
             <div class="news-info">
                 <h3 class="title">Article 7</h3>
                 <p class="author">By <a href="">Author Link</a></p>
@@ -153,26 +169,28 @@
     </section>
 
 </main>
- <footer>
-        <div class="foot-summary">
-        <a aria-label="aboutNasa" href="https://www.nasa.gov/about/"><img src="../../assets/img/page/nasa-6.svg" alt="NASA logo"/></a>
-        <p>National Aeronautics and Space Administration</p>
-        </div>
+<footer>
+    <p>National Aeronautics and Space Administration</p>
+    <a aria-label="aboutNasa" href="https://www.nasa.gov/about/"><img src="../../assets/img/page/nasa-still.png"
+            alt="NASA logo" /></a>
 
-        <div class="foot-nav">
-            <nav class="end-nav">
-                <ul>
+    <div class="foot-nav">
+        <nav class="end-nav">
+            <ul>
                 <li><a href="#top">Back to Top</a></li>
-                <li><a href = "../home/index.html">Home</a></li>
-                <li><a href = "../missions/missions.html">Missions</a></li>
-                <li><a href = "../articles/articles.html">News</a></li>
+                <li><a href="../home/index.html">Home</a></li>
+                <li><a href="../missions/missions.html">Missions</a></li>
+                <li><a href="../articles/articles.html">News</a></li>
             </ul>
-            </nav>
-        </div>
+        </nav>
+    </div>
 
-        <div class="foot-disclaim">
-            This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing this
-            work.
-        </div>
-    </footer>
-    </body>
+    <div class="foot-disclaim">
+        This website was created as a student project for educational purposes. NASA is not affiliated with or endorsing
+        this
+        work.
+    </div>
+</footer>
+<script src="../../assets/js/scripts.js"></script>
+</body>
+</html>
